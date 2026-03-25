@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+    
+        .social-icons{
+            
+            padding-top: 10px;
+            
+        }
+        
+
+    </style>
+    
+    <h1>Welcome To CodeHelp</h1>
+    <h2>Contact Us Form</h2>
+
+    <form>
+        <label for="name">Name :</label>
+        <input type="text" name="name" placeholder="Enter Your Username">
+        <br>
+
+        <label for="email">Email :</label>
+        <input type="text" name="email" placeholder="Enter Your Email">
+        <br>
+
+        <label for="Contactnumber">Contact Number :</label>
+        <input type="tel" id="phone" name="Contactnumber" placeholder="Enter Your Contact Number">
+        <br>
+
+        <label for="Gender">Gender :</label>
+        <select style="width: 10%;" name="Gender" id="gender-select" >
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+        </select>
+        <br>
+
+        <label for="birth">Date Of Birth :</label>
+        <input type="date" name="birth" id="birth">
+        <br>
+
+        <div class="rating">
+            <label for="rating">Rating :</label>
+            <input type="radio" name="rating" ><label for="star5">1</label>
+            <input type="radio" name="rating" ><label for="star4">2</label>
+            <input type="radio" name="rating" ><label for="star3">3</label>
+            <input type="radio" name="rating" ><label for="star2">4</label>
+            <input type="radio" name="rating" ><label for="star1">5</label>
+        </div>
+
+        <label for="message">Enter Your Message :</label>
+        <br>
+        <textarea style="width: 20%;" placeholder="Enter Your Message" rows="5"></textarea>
+
+        <div class="btn">
+            <button type="submit">Send</button >
+            <button type="reset">Reset</button>
+        </div>
+        
+        <div class="social-icons">
+            <a href="https://www.youtube.com/" id="yt" target="_blank"><img src="youtube.png" alt="YouTube"></a>
+            <a href="https://www.instagram.com/" id="it" target="_blank"><img src="instagram.png" alt="Instagram"></a> 
+            <a href="https://web.telegram.org/ " id="tele" target="_blank"><img src="telegram.png" alt="Telegram"></a>
+        </div>
+    </form>
+</body>
+</html>
